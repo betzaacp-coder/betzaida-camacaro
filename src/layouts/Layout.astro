@@ -6,18 +6,49 @@
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>startup go global</title>
 	</head>
 	<body>
-		<slot />
+		<header>
+			<nav>
+				<ul>
+					<li><a href="/">insio</a></li>
+					<li><a href="/about">acerca de</a></li>
+				</ul>
+				
+				
+				
+			</nav>
+			<main>
+				<slot />
+			</main>
+		</header>
 	</body>
 </html>
 
 <style>
-	html,
+	html {
+	background-color: black;
+		color: #fff;
+		
+	}
 	body {
 		margin: 0;
-		width: 100%;
-		height: 100%;
+		padding: 0;
+		box-sizing: border-box;
 	}
+	main{
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}   padding:1rem;
+	nav> ul{
+		list-style: none;
+		display: flex;
+		gap: 1rem;
+		justify-content: end;
+		padding: 1rem;
+		font-size: large;
+	}
+    
 </style>
